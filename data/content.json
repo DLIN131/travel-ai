@@ -2,9 +2,9 @@
   "dailyRecommendation": {
     "name": "瑞士，策馬特 (Zermatt)",
     "description": "AI 暫時無法生成文案，但策馬特的馬特洪峰絕對值得一訪！被白雪覆蓋的阿爾卑斯山巒、空氣中瀰漫的巧克力香氣，這裡是每個旅人心中的夢幻目的地。",
-    "imageUrl": "https://images.unsplash.com/photo-1507039102241-5ec61d624406?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NTE4ODJ8MHwxfHNlYXJjaHwxfHxaZXJtYXR0JTIwdHJhdmVsfGVufDB8MHx8fDE3OTg3NzkzNTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "imageUrl": "https://images.unsplash.com/photo-1507039102241-5ec61d624406?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5NTE4ODJ8MHwxfHNlYXJjaHwxfHxaZXJtYXR0JTIwdHJhdmVsfGVufDB8MHx8fDE3OTg2OTIwNDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
     "affiliateUrl": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&city=%E7%91%9E%E5%A3%AB%EF%BC%8C%E7%AD%96%E9%A6%AC%E7%89%B9%20(Zermatt)",
-    "displayDate": "2027-01-01T04:55:59.695Z"
+    "displayDate": "2027-01-02T04:28:18.610Z"
   },
   "upcomingEvents": [
     {
@@ -17,22 +17,22 @@
       "ticketUrl": "https://www.ticketweb.uk/event/mods-mayday-round-chapel-tickets/11770435?REFERRAL_ID=tmfeed"
     },
     {
-      "id": "rZ7HnEZ1AfjOFN",
-      "title": "BLUE FRIDAY SPECIAL! Entry to All Shows at the Blue Moon for 2026!",
-      "location": "Lafayette, United States Of America",
-      "startDate": "2026-01-01T18:00:00Z",
+      "id": "1Ad0ZbYGkDbfd1v",
+      "title": "Wayne Newton | Official Caesars Ticket + Hotel Packages",
+      "location": "Las Vegas, United States Of America",
+      "startDate": "2026-08-19T02:00:00Z",
       "endDate": null,
-      "description": "Music 活動 — 即將在 Blue Moon Saloon 舉行。",
-      "ticketUrl": "https://www.ticketweb.com/event/blue-friday-special-entry-to-blue-moon-saloon-tickets/14720223"
+      "description": "Music 活動 — 即將在 Bugsy's Cabaret at Flamingo 舉行。",
+      "ticketUrl": "https://travel.ticketmaster.com/attraction/167?_uid=2d1a81bc-09c6-45ae-ba80-43c6cfcac5ca&utm_source=Caesars_TM&utm_medium=Wayne_Newton_ADP"
     },
     {
-      "id": "rZ7HnEZ1AfjOGS",
-      "title": "I'm On the List! + 1 (Entry to all shows at the Blue Moon in 2026 for you and a guest and your first drink is on us!)",
-      "location": "Lafayette, United States Of America",
-      "startDate": "2026-01-01T18:00:00Z",
+      "id": "1Ad0Z_oGknE-enB",
+      "title": "Donny Osmond | Official Caesars Ticket + Hotel Packages",
+      "location": "Las Vegas, United States Of America",
+      "startDate": "2026-08-26T17:00:00Z",
       "endDate": null,
-      "description": "Music 活動 — 即將在 Blue Moon Saloon 舉行。",
-      "ticketUrl": "https://www.ticketweb.com/event/im-on-the-list-blue-moon-saloon-tickets/14720333"
+      "description": "Music 活動 — 即將在 Harrah's Showroom at Harrah's Las Vegas 舉行。",
+      "ticketUrl": "https://travel.ticketmaster.com/en-US/attraction/48218?_uid=2d1a81bc-09c6-45ae-ba80-43c6cfcac5ca&utm_source=Caesars_TM&utm_medium=Donny_Osmond_ADPcityName=Las%20Vegas&stateCode=NV&countryCode=US"
     },
     {
       "id": "1AsZkfFGkewO5CE",
